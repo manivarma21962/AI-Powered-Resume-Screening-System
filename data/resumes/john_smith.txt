@@ -1,0 +1,13 @@
+John Smith
+Backend Developer
+
+Experience
+Built backend services using Java and Spring Boot.
+Designed and maintained SQL databases.
+Worked with Docker and Kubernetes for deployment.
+
+Skills
+Java, Spring Boot, SQL, Docker, Kubernetes
+
+Education
+B.S. in Information Technology

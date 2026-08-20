@@ -1,0 +1,14 @@
+Jane Doe
+Python Developer
+
+Experience
+Built machine learning pipelines using scikit-learn and pandas.
+Developed REST APIs for data processing services.
+Worked on NLP projects involving text classification and sentiment analysis.
+Deployed models on AWS using EC2 and S3.
+
+Skills
+Python, scikit-learn, pandas, NLP, REST APIs, AWS, Git
+
+Education
+B.S. in Computer Science

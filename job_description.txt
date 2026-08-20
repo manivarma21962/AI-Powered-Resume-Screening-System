@@ -1,0 +1,5 @@
+We are looking for a Python Developer with strong experience in machine learning,
+natural language processing (NLP), and data analysis. The ideal candidate has
+worked with scikit-learn, pandas, and REST APIs, and has built end-to-end
+data pipelines. Experience with cloud platforms like AWS or GCP is a plus.
+Strong communication and problem-solving skills are required.
